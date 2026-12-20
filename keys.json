@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:58:38Z",
+ "updated": "2026-12-20T11:06:47Z",
  "current": {
   "ref": 65.38,
   "low": 63.0,
@@ -45,8 +45,8 @@
    "url": "https://skinport.com/tf2/market/tool?item=Mann+Co.+Supply+Crate+Key",
    "unit": "usd",
    "buy": null,
-   "sell": 1.75,
-   "median": 1.79
+   "sell": 1.79,
+   "median": 1.92
   }
  ],
  "history": [
@@ -2092,6 +2092,32 @@
     "skinport": {
      "s": 1.75,
      "m": 1.79
+    }
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "ref": 65.38,
+   "shops": {
+    "stn": {
+     "b": 79.22,
+     "s": 83.22
+    },
+    "scrap": {
+     "b": 79.33,
+     "s": 83.33
+    },
+    "steam": {
+     "s": 2.07,
+     "m": 2.09
+    },
+    "mannco": {
+     "b": 1.71,
+     "s": 1.72
+    },
+    "skinport": {
+     "s": 1.79,
+     "m": 1.92
     }
    }
   }
