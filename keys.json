@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:48:02Z",
+ "updated": "2026-12-29T13:55:39Z",
  "current": {
   "ref": 79.0,
   "low": 78.0,
@@ -11,16 +11,16 @@
    "name": "STN Trading",
    "url": "https://stntrading.eu/tf2/keys",
    "unit": "ref",
-   "buy": 76.11,
-   "sell": 80.11
+   "buy": 74.11,
+   "sell": 78.11
   },
   {
    "id": "scrap",
    "name": "Scrap.tf",
    "url": "https://scrap.tf/item/mann-co-supply-crate-key",
    "unit": "ref",
-   "buy": 77.66,
-   "sell": 81.66
+   "buy": 76.0,
+   "sell": 80.0
   },
   {
    "id": "steam",
@@ -28,15 +28,15 @@
    "url": "https://steamcommunity.com/market/listings/440/Mann%20Co.%20Supply%20Crate%20Key",
    "unit": "usd",
    "buy": null,
-   "sell": 2.09,
-   "median": 2.09
+   "sell": 2.1,
+   "median": 2.11
   },
   {
    "id": "mannco",
    "name": "Mannco.store",
    "url": "https://mannco.store/item/440-mann-co-supply-crate-key",
    "unit": "usd",
-   "buy": 1.75,
+   "buy": 1.74,
    "sell": 1.76
   },
   {
@@ -45,8 +45,8 @@
    "url": "https://skinport.com/tf2/market/tool?item=Mann+Co.+Supply+Crate+Key",
    "unit": "usd",
    "buy": null,
-   "sell": 1.78,
-   "median": 1.85
+   "sell": 1.73,
+   "median": 1.84
   }
  ],
  "history": [
@@ -2326,6 +2326,32 @@
     "skinport": {
      "s": 1.78,
      "m": 1.85
+    }
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "ref": 79.0,
+   "shops": {
+    "stn": {
+     "b": 74.11,
+     "s": 78.11
+    },
+    "scrap": {
+     "b": 76.0,
+     "s": 80.0
+    },
+    "steam": {
+     "s": 2.1,
+     "m": 2.11
+    },
+    "mannco": {
+     "b": 1.74,
+     "s": 1.76
+    },
+    "skinport": {
+     "s": 1.73,
+     "m": 1.84
     }
    }
   }
